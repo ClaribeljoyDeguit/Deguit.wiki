@@ -1,1 +1,1 @@
-Have fun, we're gonna die anyways
+Ride or die
